@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+
+# C++ / Build
+*.out
+*.o
+build/
+bin/
+obj/
+
+# Node.js
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# Mac / Windows junk
+.DS_Store
+Thumbs.db
